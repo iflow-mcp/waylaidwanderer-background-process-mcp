@@ -1,11 +1,11 @@
 {
-  "name": "@waylaidwanderer/background-process-mcp",
+  "name": "@iflow-mcp/waylaidwanderer-background-process-mcp",
   "version": "1.2.13",
   "description": "",
   "main": "index.js",
   "type": "module",
   "bin": {
-    "bgpm": "./bin/bgpm"
+      "iflow-mcp-waylaidwanderer-background-process-mcp": "./bin/bgpm"
   },
   "files": [
     "dist",
